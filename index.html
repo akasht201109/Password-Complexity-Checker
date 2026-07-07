@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ProDigy Infotech | Password Complexity Checker</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700&family=Rajdhani:wght@400;500;600&family=Share+Tech+Mono&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="topbar">
+      <div class="brand">ProDigy Infotech</div>
+      <nav class="nav-menu">
+        <a href="#home">Home</a>
+        <a href="#task">Task</a>
+        <a href="#about">About</a>
+        <a href="#features">Features</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="home" class="hero-section">
+        <div class="hero-copy">
+          <span class="eyebrow">Task 03</span>
+          <h1>Password Complexity Checker</h1>
+          <p>Assess password strength instantly and get actionable feedback for better security.</p>
+          <div class="hero-actions">
+            <a href="#checker" class="btn btn-primary">Check Your Password</a>
+            <a href="#features" class="btn btn-secondary">View Features</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="task" class="cards-section">
+        <h2>Task Overview</h2>
+        <p>Build a password strength tool that evaluates length, uppercase, lowercase, numbers and special characters.</p>
+        <div class="cards-grid">
+          <div class="card">
+            <h3>Strength Criteria</h3>
+            <ul>
+              <li>Minimum length</li>
+              <li>Uppercase letters</li>
+              <li>Lowercase letters</li>
+              <li>Numbers</li>
+              <li>Special characters</li>
+              <li>Entropy & crack time</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Designed For</h3>
+            <p>Students, developers and security-conscious users who want stronger passwords with clear feedback.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="checker" class="checker-section">
+        <div class="checker-panel">
+          <div class="panel-header">
+            <h2>Password Strength Checker</h2>
+            <p>Type a password to see live analysis and suggestions.</p>
+          </div>
+          <div class="input-group">
+            <label for="password">Password</label>
+            <input id="password" type="password" placeholder="Enter password" autocomplete="off" />
+          </div>
+          <div class="strength-meter">
+            <div class="meter-bar"></div>
+          </div>
+          <div class="strength-summary">
+            <span id="strengthLabel">Strength: --</span>
+            <span id="entropyLabel">Entropy: -- bits</span>
+          </div>
+          <div class="criteria-list">
+            <div class="criterion" id="criterion-length"><span></span>At least 8 characters</div>
+            <div class="criterion" id="criterion-upper"><span></span>Uppercase letter</div>
+            <div class="criterion" id="criterion-lower"><span></span>Lowercase letter</div>
+            <div class="criterion" id="criterion-number"><span></span>Number</div>
+            <div class="criterion" id="criterion-special"><span></span>Special character</div>
+          </div>
+          <div class="feedback-panel">
+            <h3>Feedback</h3>
+            <div class="feedback-row">
+              <div id="strengthBadge" class="strength-badge">--</div>
+              <div class="feedback-stats">
+                <div id="scorePercent">Score: --%</div>
+                <div id="crackTime">Estimated crack time: --</div>
+                <div id="entropySmall">Entropy: -- bits</div>
+              </div>
+            </div>
+            <p id="feedbackText">Enter a password to receive feedback.</p>
+            <ul id="suggestionsList" class="suggestions-list"></ul>
+          </div>
+          <div class="generator-panel">
+            <button id="generateBtn" class="btn btn-primary">Generate Strong Password</button>
+            <button id="copyBtn" class="btn btn-secondary">Copy Password</button>
+          </div>
+          <div class="encryption-panel">
+            <label for="secretKey">Encryption key</label>
+            <input id="secretKey" type="text" placeholder="ProDigyKey" />
+            <div class="encryption-actions">
+              <button id="encryptBtn" class="btn btn-primary">Encrypt</button>
+              <button id="decryptBtn" class="btn btn-secondary">Decrypt</button>
+            </div>
+            <textarea id="resultBox" readonly placeholder="Encrypted or decrypted output appears here"></textarea>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="info-section">
+        <h2>About ProDigy Infotech</h2>
+        <p>ProDigy Infotech creates polished UI experiences with security-first tools. This password checker combines usability, analytics, and neon design.</p>
+      </section>
+
+      <section id="features" class="features-section">
+        <h2>Features</h2>
+        <div class="feature-grid">
+          <article class="feature-card">
+            <h3>Real-time analysis</h3>
+            <p>See instantly how strong your password is while you type.</p>
+          </article>
+          <article class="feature-card">
+            <h3>Entropy meter</h3>
+            <p>Estimated bits of entropy help you understand password quality.</p>
+          </article>
+          <article class="feature-card">
+            <h3>Crack time</h3>
+            <p>Know how long a password would take to brute-force using modern estimates.</p>
+          </article>
+          <article class="feature-card">
+            <h3>Encrypt / Decrypt</h3>
+            <p>Lightweight XOR + Base64 flow for demo encryption using your secret key.</p>
+          </article>
+          <article class="feature-card">
+            <h3>Password generator</h3>
+            <p>One-click creation of a strong 20-character password.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact" class="contact-section">
+        <div>
+          <h2>Contact</h2>
+          <p>For questions or feedback, reach out to ProDigy Infotech.</p>
+        </div>
+        <div class="contact-cards">
+          <div class="contact-card">
+            <h3>Email</h3>
+            <p>contact@prodigyinfotech.com</p>
+          </div>
+          <div class="contact-card">
+            <h3>Location</h3>
+            <p>Global · Remote-friendly</p>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

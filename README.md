@@ -1,133 +1,41 @@
-# Password-Complexity-Checker
-A Python-based Password Complexity Checker that evaluates password strength using criteria such as length, uppercase and lowercase letters, numbers, and special characters. It provides real-time feedback and suggestions to help users create stronger, more secure passwords.
+# Password Complexity Checker
 
-# 🔐 Password Complexity Checker
+ProDigy Infotech — Task 03
 
-A simple Python application that evaluates the strength of a password based on essential security criteria. The tool checks password length, uppercase and lowercase letters, numbers, and special characters, then provides feedback and suggestions to help users create stronger and more secure passwords.
+## Overview
 
-## 🚀 Features
+This project is a password strength checker built with HTML, CSS, and JavaScript. It evaluates password complexity using criteria such as length, uppercase, lowercase, numbers, and special characters. The app also provides entropy estimation, crack time feedback, a strong password generator, and a simple XOR encryption/decryption demo.
 
-- 🔍 Checks password strength instantly
-- 🔠 Detects uppercase and lowercase letters
-- 🔢 Verifies the presence of numbers
-- 🔣 Identifies special characters
-- 📏 Validates minimum password length
-- 💬 Provides feedback and improvement suggestions
-- 🛡️ Helps users create secure passwords
+## Files
 
-## 🛠️ Technologies Used
+- `index.html` — main app markup with navigation sections for Home, Task, About, Features, and Contact.
+- `style.css` — neon dark theme with responsive layout and glassmorphism styling.
+- `app.js` — password analysis logic, real-time feedback, generator, and encrypt/decrypt flows.
 
-- Python 3
-- Regular Expressions (`re` module)
+## Run Locally
 
-## 📂 Project Structure
+1. Open the `password-checker` folder in VS Code.
 
-```
-Password-Complexity-Checker/
-│── password_checker.py
-│── README.md
-│── requirements.txt
+2. Install Node dependencies and run the integrated server (recommended):
+
+```powershell
+cd "password-checker"
+npm install
+npm start
 ```
 
-## 📦 Installation
+The server will run on `http://localhost:3000` and serves both the static site and the API endpoints.
 
-1. Clone the repository
+3. Alternatively, open `index.html` with Live Server or directly in your browser — the app will use local logic when the API is not available.
 
-```bash
-git clone https://github.com/your-username/Password-Complexity-Checker.git
-```
+## Sections Included
 
-2. Navigate to the project directory
+- Home
+- Task
+- About
+- Features
+- Contact
 
-```bash
-cd Password-Complexity-Checker
-```
+## Notes
 
-3. Install dependencies (if required)
-
-```bash
-pip install -r requirements.txt
-```
-
-## ▶️ Usage
-
-Run the Python script:
-
-```bash
-python password_checker.py
-```
-
-Enter a password when prompted, and the program will evaluate its strength and provide feedback.
-
-## 📸 Example
-
-### Input
-
-```text
-Enter Password: Hello@123
-```
-
-### Output
-
-```text
-Password Strength: Strong
-
-✔ Minimum length satisfied
-✔ Contains uppercase letters
-✔ Contains lowercase letters
-✔ Contains numbers
-✔ Contains special characters
-```
-
-### Weak Password Example
-
-```text
-Enter Password: hello
-
-Password Strength: Weak
-
-Suggestions:
-- Increase password length
-- Add uppercase letters
-- Include numbers
-- Add special characters
-```
-
-## 🔐 Password Strength Criteria
-
-| Criteria | Requirement |
-|----------|-------------|
-| Length | At least 8 characters |
-| Uppercase Letters | A–Z |
-| Lowercase Letters | a–z |
-| Numbers | 0–9 |
-| Special Characters | ! @ # $ % ^ & * ( ) _ + etc. |
-
-## 🎯 Learning Objectives
-
-- Understand password security principles
-- Learn Python string handling
-- Use Regular Expressions (`re`)
-- Build a beginner-friendly cybersecurity project
-- Improve secure coding practices
-
-## 🔮 Future Improvements
-
-- GUI using Tkinter
-- Password strength meter
-- Password generator
-- Breached password detection
-- Password entropy calculation
-- Dark mode interface
-
-## 🤝 Contributing
-
-Contributions are welcome! Feel free to fork this repository, improve the project, and submit a pull request.
-
-## 📄 License
-
-This project is created for educational and learning purposes.
-
----
-
-⭐ If you found this project useful, don't forget to give it a star!
+The encryption feature is for demonstration only. In production, use secure algorithms like AES or bcrypt.
